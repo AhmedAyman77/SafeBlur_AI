@@ -1,2 +1,4 @@
 test/
 *.pth
+config.bat
+node_modules
